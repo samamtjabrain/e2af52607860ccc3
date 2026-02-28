@@ -1,0 +1,6 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=850000,RESOLUTION=764x576
+https://raw.githubusercontent.com/samamtjabrain/e2af52607860ccc3/refs/heads/master/576p/github_playlist_576p.m3u8?_cb=1772289384
+#EXT-X-STREAM-INF:BANDWIDTH=850000,RESOLUTION=848x480
+https://raw.githubusercontent.com/samamtjabrain/e2af52607860ccc3/refs/heads/master/480p/github_playlist_480p.m3u8?_cb=1772289384
